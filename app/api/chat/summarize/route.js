@@ -1,5 +1,7 @@
 import { isConversationId, summarizeConversation } from "../../../../lib/chat-memory";
 
+export const maxDuration = 60;
+
 export async function POST(request) {
   try {
     let body;

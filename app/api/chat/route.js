@@ -19,6 +19,8 @@ import {
 import { groundChatReply } from "../../../lib/chat-grounding";
 import { formatChatReplyWithProductCards } from "../../../lib/chat-product-cards";
 
+export const maxDuration = 60;
+
 const ai = new GoogleGenAI({
   apiKey: process.env.GEMINI_API_KEY,
 });

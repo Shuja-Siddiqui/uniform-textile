@@ -2,6 +2,8 @@ import { supabaseAdmin as supabase } from "../../../../lib/supabase-admin";
 import { isConversationId } from "../../../../lib/chat-memory";
 import { presentChatHistoryMessages } from "../../../../lib/chat-product-cards";
 
+export const maxDuration = 60;
+
 export async function GET(request, { params }) {
   try {
     const { id } = await params;
